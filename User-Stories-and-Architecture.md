@@ -1,3 +1,6 @@
+### Summary:
+This project fullfills the customer request of deisgning
+
 ### Target User:
 The target user for this function is the average twitter user. The main focus of this program is to give the user a summary of a twitter feed at any given time so they can see how their day, or another person's day is going.
 
@@ -8,10 +11,11 @@ The target user for this function is the average twitter user. The main focus of
 * As a user, I want to know how popular my tweets are.
 * As a user, I want to read the top five tweets of (a) my feed, (b) someone else's feed, (c) a hashtag feed.
 
-### MVP
+## MVP
 The user stories defined as the MVP are the following:
 * As a user I want, a summary of (a) my feed, (b) someone else's feed, (c) a hashtag feed.
 * As a user, I want to read the top five tweets of (a) my feed, (b) someone else's feed, (c) a hashtag feed.
 
 ### Architecture:
 Input --> Twitter Module --> Google NLP Module --> Output
+## System Design Details:
