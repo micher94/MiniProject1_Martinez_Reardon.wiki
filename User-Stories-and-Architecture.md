@@ -1,5 +1,5 @@
 ### Summary:
-This project fullfills the customer request of deisgning
+This project fulfills the customer request of designing 
 
 ### Target User:
 The target user for this function is the average twitter user. The main focus of this program is to give the user a summary of a twitter feed at any given time so they can see how their day, or another person's day is going.
