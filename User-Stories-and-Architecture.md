@@ -18,4 +18,6 @@ The user stories defined as the MVP are the following:
 
 ### Architecture:
 Input --> Twitter Module --> Google NLP Module --> Output
+
 ## System Design Details:
+The user runs the program and a menu pops up asking the user to choose which option they want to run. Option 1 is receiving the Top 5 Tweets of their search term, and option 2 returns the sentiment of the search term.
